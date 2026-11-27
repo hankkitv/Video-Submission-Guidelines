@@ -14,7 +14,7 @@ Please review the following guidelines before participating.
 
 - **Independent Visit:** You will visit the designated restaurant independently and manage your own video recording.
 - **Upfront Payment:** You are responsible for covering your meal and related expenses upfront during the visit.
-- **Reimbursement:** We will reimburse your actual eligible expenses, up to a maximum of **₩100,000**, upon receiving your completed video and a valid itemized restaurant receipt.
+- **Reimbursement:** We will reimburse your actual eligible expenses upon receiving your completed video and a valid itemized restaurant receipt.
 - **Payment Timeline:** Reimbursement will be processed within **24 hours** after we receive both your completed video and valid itemized receipt.
 - **Publication Is Not a Payment Condition:** Reimbursement is not dependent on whether HankkiTV ultimately chooses to publish your video, provided the submission meets the stated requirements.
 
